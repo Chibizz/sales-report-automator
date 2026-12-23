@@ -4,8 +4,11 @@ Upload a CSV or Excel sales file and get revenue by product and grand total auto
 
 ## Example Output
 Rice: 15000
+
 Beans: 9000
+
 Garri: 12500
+
 Grand Total: 36500
 
 ## Features
