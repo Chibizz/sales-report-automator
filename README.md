@@ -22,4 +22,4 @@ Python, Pandas, OpenPyXL, Streamlit
 
 ## How to Run
 pip install -r requirements.txt
-python sales_automator.py
+python sales_report.py
